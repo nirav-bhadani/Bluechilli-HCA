@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-labelledby="vitalityTitle">
+  <title id="vitalityTitle">Vitality logo</title>
+  <defs>
+    <linearGradient id="vitalityGrad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#8BC53F"/>
+      <stop offset="1" stop-color="#4E8F1E"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="120" fill="none"/>
+  <g transform="translate(14 12)">
+    <path d="M16 58c8-18 16-32 35-40-7 11-11 21-11 33 0 17 11 29 28 34-27 6-44-3-52-27z" fill="url(#vitalityGrad)"/>
+    <circle cx="65" cy="18" r="9" fill="#6EA832"/>
+    <text x="92" y="66" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="56" font-style="italic" font-weight="700" fill="#5A8F20" letter-spacing="0.5">
+      Vitality
+    </text>
+  </g>
+</svg>
